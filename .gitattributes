@@ -1,0 +1,8 @@
+# Keep text (XMP, CSV, JSON, Lua, mjs) LF in the repository on every platform.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary
+*.pdf binary
+*.cr3 binary
