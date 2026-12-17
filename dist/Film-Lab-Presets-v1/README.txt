@@ -4,12 +4,13 @@ Film Lab - presets for Lightroom Classic
 Version 1.0, 2026-12-14
 Tested on Lightroom Classic 15.2.1 (Camera Raw, Process Version 15.4)
 
-CONTENTS: 58 presets in three layers.
+CONTENTS: 77 presets in two branches.
 
 HOW TO IMPORT
 1. Lightroom Classic -> File -> Import Develop Profiles and Presets, pick this zip.
 2. The presets appear in the "Presets" panel in these groups:
-   "01 Base - Kodak", "01 Base - Fuji", "01 Base - B+W", "02 Curve", "03 Grain".
+   "01 Base - Kodak", "01 Base - Fuji", "01 Base - B+W", "02 Curve", "03 Grain"
+   (scan branch) and "001 Base - B+W", "002 Curve", "003 Grain" (datasheet branch).
 Alternative without importing: unzip the archive into
    C:\Users\<name>\AppData\Roaming\Adobe\CameraRaw\Settings
 and restart Lightroom. The folder name inside does not matter, groups are read from the
@@ -39,6 +40,23 @@ IMPORTANT DETAILS
   - For B+W: 01 Base - B+W already carries the stock's tone. If you apply 02 Curve after it,
     the stock's tone is replaced by the light-based curve - choose which matters more for the frame.
   - 01 and 03 do not overwrite each other; change them independently.
+
+DATASHEET BRANCH (001 / 002 / 003, B+W only)
+  Built from the manufacturers' public datasheets (Kodak, Fujifilm, Ilford): spectral
+  sensitivity, H&D curves and granularity. No lab scans are used. Use it the same way as the
+  scan branch, 001 -> 002 -> 003, one preset per layer per frame.
+  001 Base - B+W (12): Acros II, Delta 100/400/3200, FP4+, HP5+, Ortho,
+    PANF, T-Max 100/400/P3200, Tri-X. Grey mixer = datasheet spectral sensitivity integrated
+    over the bands; tone = black lift from the base fog plus the shoulder shape.
+  002 Curve (4): 1 Underdeveloped, 2 Normal, 3 Extended, 4 Pushed. Average H&D shape
+    at four development levels (gamma 0.50 / 0.62 / 0.74 / 0.86). The curves are soft and differ
+    only slightly: at mid-grey (128) the output is between 117 and 129.
+  003 Grain (3): 1 Fine, 2 Medium, 3 Coarse, scaled from datasheet RMS granularity
+    (Kodak, Fuji). Ilford publishes no RMS figures; the anchor 35mm Classic = Tri-X (RMS 17) is
+    an assumption. Luminance and colour noise reduction are off.
+  Known limits: for Pan F+ and Tri-X the datasheet mixer disagrees with the scan branch
+  (correlation of the shape is negative); both are kept as computed and not fitted to the scans.
+  The T-Max P3200 tone is linear because its H&D chart was not digitised.
 
 NOT IN THE PACKAGE
   - Kodak Ektachrome Cross Processed: cross-processing needs a separate mode

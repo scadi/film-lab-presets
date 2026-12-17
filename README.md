@@ -4,7 +4,9 @@ English | [Русский](README.ru.md)
 
 Film-emulation presets for **Adobe Lightroom Classic**, calibrated from real scans of a
 ColorChecker Digital SG chart: 21 Kodak and Fuji colour stocks, 15 B+W stocks in two
-exposure variants, plus separate tone and grain layers.
+exposure variants, plus separate tone and grain layers. A second, independent branch
+(`001` / `002` / `003`) builds 12 B+W stocks from the manufacturers' public datasheets
+instead of scans.
 
 The presets are not made by eye: the colour of every stock was recovered from the 140
 patches of a chart scanned on Noritsu and Frontier lab scanners, and matched against the
@@ -14,13 +16,14 @@ the calibration tables and scans are not published.
 ## Quick start
 
 1. Download [`dist/Film-Lab-Presets-v1.zip`](dist/Film-Lab-Presets-v1.zip) and unzip it.
-2. Copy the folders `01 Base - *`, `02 Curve`, `03 Grain` to
-   `%APPDATA%\Adobe\CameraRaw\Settings`.
+2. Copy the folders `01 Base - *`, `02 Curve`, `03 Grain` (and, for the datasheet branch,
+   `001 Base - B+W`, `002 Curve`, `003 Grain`) to `%APPDATA%\Adobe\CameraRaw\Settings`.
 3. Restart Lightroom Classic. The presets appear in the **Presets** panel under their groups.
 
 Apply one layer 01 preset per frame and, optionally, one preset from `02 Curve` and one
 from `03 Grain`. The numbers in the names set the order of application and the order of the
-groups in the panel.
+groups in the panel. Do not mix the two branches on one frame: take either the `01`-`03`
+stack or the `001`-`003` stack.
 
 ## Layer scheme
 
@@ -36,11 +39,22 @@ balance, contrast or the curve: attempts to bake the measured tone curve into it
 highlights on real files, so tone lives in layer 02, which you can skip or replace. Layer 02
 replaces the whole tone curve, so only one of its variants is applied per frame.
 
+### Datasheet branch (B+W only)
+
+Built from the public datasheets of Kodak, Fujifilm and Ilford: spectral sensitivity, H&D
+curves and granularity. No lab scans are involved.
+
+| Layer | What it does | Count |
+|---|---|---|
+| `001 Base - B+W` | grey mixer from the spectral sensitivity + tone from base fog and shoulder shape. Acros II, Delta 100/400/3200, FP4+, HP5+, Ortho, PANF, T-Max 100/400/P3200, Tri-X | 12 |
+| `002 Curve` | average H&D shape by development level: `1 Underdeveloped`, `2 Normal`, `3 Extended`, `4 Pushed` | 4 |
+| `003 Grain` | grain scaled from datasheet RMS granularity: `1 Fine`, `2 Medium`, `3 Coarse` | 3 |
+
 ## What is in the repository
 
-- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 58 presets with a README and a
+- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 77 presets with a README and a
   manifest.
-- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 58 XMP presets in five folders,
+- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 77 XMP presets in eight folders,
   `README.txt` / `README.ru.txt`, `MANIFEST.csv` and `LICENSE.txt`.
 - `README.md` / `README.ru.md` and `LICENSE`.
 
@@ -58,6 +72,11 @@ scans stay out of this repository.
   balance normalisation), Fuji Natura 1600 and NHG II 800 (the chart detector failed).
 - Slider scales (hue 100 ~ 30 deg, saturation 100 ~ 100 % chroma, B&W mixer 100 ~ 50 L\*)
   are accepted conventions and have not been verified empirically.
+- Datasheet branch: for Pan F+ and Tri-X the datasheet mixer disagrees with the scan branch
+  (negative correlation of the shape); both are kept as computed, not fitted to the scans.
+  Ilford publishes no RMS granularity, so `003 Grain` is anchored on Tri-X (RMS 17) by
+  assumption. The T-Max P3200 tone is linear because its H&D chart was not digitised. The
+  `002 Curve` variants are soft and differ only slightly (mid-grey 117-129).
 - B&W tone is modelled as linear (slope <= 1, black lift <= 24, white restored only in the
   last 6 %), so a preset can never add contrast.
 

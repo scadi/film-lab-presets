@@ -1,4 +1,23 @@
 ﻿group,name,file,kind,tone_curve,grain_amount
+001 Base - B+W,Acros II,001 Base - B+W/001 Base - B+W - Acros II.xmp,b+w base,yes,
+001 Base - B+W,Delta 100,001 Base - B+W/001 Base - B+W - Delta 100.xmp,b+w base,yes,
+001 Base - B+W,Delta 3200,001 Base - B+W/001 Base - B+W - Delta 3200.xmp,b+w base,yes,
+001 Base - B+W,Delta 400,001 Base - B+W/001 Base - B+W - Delta 400.xmp,b+w base,yes,
+001 Base - B+W,FP4+,001 Base - B+W/001 Base - B+W - FP4+.xmp,b+w base,yes,
+001 Base - B+W,HP5+,001 Base - B+W/001 Base - B+W - HP5+.xmp,b+w base,yes,
+001 Base - B+W,Ortho,001 Base - B+W/001 Base - B+W - Ortho.xmp,b+w base,yes,
+001 Base - B+W,PANF,001 Base - B+W/001 Base - B+W - PANF.xmp,b+w base,yes,
+001 Base - B+W,T-Max 100,001 Base - B+W/001 Base - B+W - T-Max 100.xmp,b+w base,yes,
+001 Base - B+W,T-Max 400,001 Base - B+W/001 Base - B+W - T-Max 400.xmp,b+w base,yes,
+001 Base - B+W,T-Max P3200,001 Base - B+W/001 Base - B+W - T-Max P3200.xmp,b+w base,yes,
+001 Base - B+W,Tri-X,001 Base - B+W/001 Base - B+W - Tri-X.xmp,b+w base,yes,
+002 Curve,1 Underdeveloped,002 Curve/002 Curve - 1 Underdeveloped.xmp,base + tone,yes,
+002 Curve,2 Normal,002 Curve/002 Curve - 2 Normal.xmp,base + tone,yes,
+002 Curve,3 Extended,002 Curve/002 Curve - 3 Extended.xmp,base + tone,yes,
+002 Curve,4 Pushed,002 Curve/002 Curve - 4 Pushed.xmp,base + tone,yes,
+003 Grain,1 Fine,003 Grain/003 Grain - 1 Fine.xmp,grain,no,12
+003 Grain,2 Medium,003 Grain/003 Grain - 2 Medium.xmp,grain,no,16
+003 Grain,3 Coarse,003 Grain/003 Grain - 3 Coarse.xmp,grain,no,29
 01 Base - B+W,Acros II,01 Base - B+W/01 Base - B+W - Acros II.xmp,b+w base,yes,
 01 Base - B+W,Acros II Push +1,01 Base - B+W/01 Base - B+W - Acros II Push +1.xmp,b+w base,yes,
 01 Base - B+W,BwXX,01 Base - B+W/01 Base - B+W - BwXX.xmp,b+w base,yes,
