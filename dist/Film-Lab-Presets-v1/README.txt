@@ -4,13 +4,14 @@ Film Lab - presets for Lightroom Classic
 Version 1.0, 2026-12-14
 Tested on Lightroom Classic 15.2.1 (Camera Raw, Process Version 15.4)
 
-CONTENTS: 77 presets in two branches.
+CONTENTS: 85 presets in two branches.
 
 HOW TO IMPORT
 1. Lightroom Classic -> File -> Import Develop Profiles and Presets, pick this zip.
 2. The presets appear in the "Presets" panel in these groups:
    "01 Base - Kodak", "01 Base - Fuji", "01 Base - B+W", "02 Curve", "03 Grain"
-   (scan branch) and "001 Base - B+W", "002 Curve", "003 Grain" (datasheet branch).
+   (scan branch) and "001 Base - Kodak", "001 Base - Fuji", "001 Base - B+W", "002 Curve", "003 Grain"
+   (datasheet branch).
 Alternative without importing: unzip the archive into
    C:\Users\<name>\AppData\Roaming\Adobe\CameraRaw\Settings
 and restart Lightroom. The folder name inside does not matter, groups are read from the
@@ -41,10 +42,16 @@ IMPORTANT DETAILS
     the stock's tone is replaced by the light-based curve - choose which matters more for the frame.
   - 01 and 03 do not overwrite each other; change them independently.
 
-DATASHEET BRANCH (001 / 002 / 003, B+W only)
+DATASHEET BRANCH (001 / 002 / 003)
   Built from the manufacturers' public datasheets (Kodak, Fujifilm, Ilford): spectral
   sensitivity, H&D curves and granularity. No lab scans are used. Use it the same way as the
   scan branch, 001 -> 002 -> 003, one preset per layer per frame.
+  001 Base - Kodak (6) and 001 Base - Fuji (2): Portra 160/400/800, Ektar, Ultra Max 400,
+    Ektachrome E100, Provia 100F, Velvia 50. Colour mixer (HSL) only, like 01 Base. Colour is computed
+    from the datasheet: spectral sensitivity of the three layers and the H&D curves. Slides also use the
+    dye spectra. For negatives the dyes and the print are assumed ideal. The grey-card state and the
+    Status A band of the slides are assumptions (the datasheets do not publish them), so the colour is
+    approximate. Some sliders of Portra 160, Ektachrome and Velvia sit at their limit.
   001 Base - B+W (12): Acros II, Delta 100/400/3200, FP4+, HP5+, Ortho,
     PANF, T-Max 100/400/P3200, Tri-X. Grey mixer = datasheet spectral sensitivity integrated
     over the bands; tone = black lift from the base fog plus the shoulder shape.
@@ -56,6 +63,8 @@ DATASHEET BRANCH (001 / 002 / 003, B+W only)
     an assumption. Luminance and colour noise reduction are off.
   Known limits: for Pan F+ and Tri-X the datasheet mixer disagrees with the scan branch
   (correlation of the shape is negative); both are kept as computed and not fitted to the scans.
+  The datasheet colour mostly does not follow the scan branch in shape (band correlation is low or
+  negative); the scans were not used and are not a criterion.
 
 NOT IN THE PACKAGE
   - Kodak Ektachrome Cross Processed: cross-processing needs a separate mode

@@ -1,0 +1,80 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="64E9705929114E9B9E4C1985ECB44303"
+   crs:SupportsAmount2="False"
+   crs:SupportsAmount="False"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="True"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:ShowInPresets="True"
+   crs:ShowInQuickActions="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="18.2.2"
+   crs:ProcessVersion="15.4"
+   crs:HasSettings="True"
+   crs:Clarity2012="0"
+   crs:Texture="0"
+   crs:Vibrance="0"
+   crs:Saturation="0"
+   crs:HueAdjustmentRed="10"
+   crs:SaturationAdjustmentRed="-9"
+   crs:LuminanceAdjustmentRed="3"
+   crs:HueAdjustmentOrange="-9"
+   crs:SaturationAdjustmentOrange="-6"
+   crs:LuminanceAdjustmentOrange="-11"
+   crs:HueAdjustmentYellow="18"
+   crs:SaturationAdjustmentYellow="-16"
+   crs:LuminanceAdjustmentYellow="-6"
+   crs:HueAdjustmentGreen="-62"
+   crs:SaturationAdjustmentGreen="-14"
+   crs:LuminanceAdjustmentGreen="-8"
+   crs:HueAdjustmentAqua="-7"
+   crs:SaturationAdjustmentAqua="-30"
+   crs:LuminanceAdjustmentAqua="-10"
+   crs:HueAdjustmentBlue="6"
+   crs:SaturationAdjustmentBlue="4"
+   crs:LuminanceAdjustmentBlue="16"
+   crs:HueAdjustmentPurple="-59"
+   crs:SaturationAdjustmentPurple="1"
+   crs:LuminanceAdjustmentPurple="25"
+   crs:HueAdjustmentMagenta="-47"
+   crs:SaturationAdjustmentMagenta="-23"
+   crs:LuminanceAdjustmentMagenta="25">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Portra 400</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default"/>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">001 Base - Kodak</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Layer 001 base colour from the manufacturer datasheet (Kodak, colour negative): spectral sensitivity and H&amp;D (and dye spectra for slides) modelled to HSL bands. No tone curve, WB, exposure, contrast or grain.</rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

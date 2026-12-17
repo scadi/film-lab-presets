@@ -5,8 +5,8 @@ English | [Русский](README.ru.md)
 Film-emulation presets for **Adobe Lightroom Classic**, calibrated from real scans of a
 ColorChecker Digital SG chart: 21 Kodak and Fuji colour stocks, 15 B+W stocks in two
 exposure variants, plus separate tone and grain layers. A second, independent branch
-(`001` / `002` / `003`) builds 12 B+W stocks from the manufacturers' public datasheets
-instead of scans.
+(`001` / `002` / `003`) builds 12 B+W and 8 colour stocks from the manufacturers' public
+datasheets instead of scans.
 
 The presets are not made by eye: the colour of every stock was recovered from the 140
 patches of a chart scanned on Noritsu and Frontier lab scanners, and matched against the
@@ -17,7 +17,7 @@ the calibration tables and scans are not published.
 
 1. Download [`dist/Film-Lab-Presets-v1.zip`](dist/Film-Lab-Presets-v1.zip) and unzip it.
 2. Copy the folders `01 Base - *`, `02 Curve`, `03 Grain` (and, for the datasheet branch,
-   `001 Base - B+W`, `002 Curve`, `003 Grain`) to `%APPDATA%\Adobe\CameraRaw\Settings`.
+   `001 Base - *`, `002 Curve`, `003 Grain`) to `%APPDATA%\Adobe\CameraRaw\Settings`.
 3. Restart Lightroom Classic. The presets appear in the **Presets** panel under their groups.
 
 Apply one layer 01 preset per frame and, optionally, one preset from `02 Curve` and one
@@ -39,22 +39,23 @@ balance, contrast or the curve: attempts to bake the measured tone curve into it
 highlights on real files, so tone lives in layer 02, which you can skip or replace. Layer 02
 replaces the whole tone curve, so only one of its variants is applied per frame.
 
-### Datasheet branch (B+W only)
+### Datasheet branch
 
 Built from the public datasheets of Kodak, Fujifilm and Ilford: spectral sensitivity, H&D
-curves and granularity. No lab scans are involved.
+curves, granularity and, for slide films, the dye spectra. No lab scans are involved.
 
 | Layer | What it does | Count |
 |---|---|---|
+| `001 Base - Kodak`, `001 Base - Fuji` | colour mixer (HSL) only, computed from the datasheet. Portra 160/400/800, Ektar, Ultra Max 400, Ektachrome E100, Provia 100F, Velvia 50 | 8 |
 | `001 Base - B+W` | grey mixer from the spectral sensitivity + tone from base fog and shoulder shape. Acros II, Delta 100/400/3200, FP4+, HP5+, Ortho, PANF, T-Max 100/400/P3200, Tri-X | 12 |
 | `002 Curve` | average H&D shape by development level: `1 Underdeveloped`, `2 Normal`, `3 Extended`, `4 Pushed` | 4 |
 | `003 Grain` | grain scaled from datasheet RMS granularity: `1 Fine`, `2 Medium`, `3 Coarse` | 3 |
 
 ## What is in the repository
 
-- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 77 presets with a README and a
+- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 85 presets with a README and a
   manifest.
-- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 77 XMP presets in eight folders,
+- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 85 XMP presets in ten folders,
   `README.txt` / `README.ru.txt`, `MANIFEST.csv` and `LICENSE.txt`.
 - `README.md` / `README.ru.md` and `LICENSE`.
 
@@ -77,6 +78,12 @@ scans stay out of this repository.
   Ilford publishes no RMS granularity, so `003 Grain` is anchored on Tri-X (RMS 17) by
   assumption. The `002 Curve` variants are soft
   and differ only slightly (mid-grey 117-129).
+- Datasheet colour is approximate. The datasheets give no dye spectra for negatives and no Status A
+  band or grey-card density for slides, so the negative dye and print stage is assumed ideal and the
+  slide model uses a grey card at density 1.0 and Gaussian Status A bands. Several sliders (mostly
+  Purple and Magenta luminance, and Portra 160 Green and Magenta hue) sit at their limits. The shape of
+  the datasheet colour does not follow the scan branch (band correlation is low or negative); the scans
+  are not a criterion for it. Portra 160 is the least reliable of the eight.
 - B&W tone is modelled as linear (slope <= 1, black lift <= 24, white restored only in the
   last 6 %), so a preset can never add contrast.
 
