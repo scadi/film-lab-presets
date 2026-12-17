@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Normal"
    crs:Cluster=""
-   crs:UUID="D2AD2F9549BE4FF893D7034582EC692F"
+   crs:UUID="589688E0041E4E828E9ACBE5A6782AE1"
    crs:SupportsAmount="False"
    crs:SupportsColor="True"
    crs:SupportsMonochrome="True"
@@ -40,8 +40,8 @@
    <crs:ToneCurvePV2012>
     <rdf:Seq>
      <rdf:li>0, 2</rdf:li>
-     <rdf:li>32, 26</rdf:li>
-     <rdf:li>64, 54</rdf:li>
+     <rdf:li>32, 25</rdf:li>
+     <rdf:li>64, 53</rdf:li>
      <rdf:li>128, 117</rdf:li>
      <rdf:li>192, 181</rdf:li>
      <rdf:li>224, 213</rdf:li>

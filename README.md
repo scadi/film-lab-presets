@@ -75,8 +75,8 @@ scans stay out of this repository.
 - Datasheet branch: for Pan F+ and Tri-X the datasheet mixer disagrees with the scan branch
   (negative correlation of the shape); both are kept as computed, not fitted to the scans.
   Ilford publishes no RMS granularity, so `003 Grain` is anchored on Tri-X (RMS 17) by
-  assumption. The T-Max P3200 tone is linear because its H&D chart was not digitised. The
-  `002 Curve` variants are soft and differ only slightly (mid-grey 117-129).
+  assumption. The `002 Curve` variants are soft
+  and differ only slightly (mid-grey 117-129).
 - B&W tone is modelled as linear (slope <= 1, black lift <= 24, white restored only in the
   last 6 %), so a preset can never add contrast.
 

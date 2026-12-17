@@ -56,7 +56,6 @@ DATASHEET BRANCH (001 / 002 / 003, B+W only)
     an assumption. Luminance and colour noise reduction are off.
   Known limits: for Pan F+ and Tri-X the datasheet mixer disagrees with the scan branch
   (correlation of the shape is negative); both are kept as computed and not fitted to the scans.
-  The T-Max P3200 tone is linear because its H&D chart was not digitised.
 
 NOT IN THE PACKAGE
   - Kodak Ektachrome Cross Processed: cross-processing needs a separate mode
