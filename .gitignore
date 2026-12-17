@@ -1,0 +1,8 @@
+# Publish only the release files; everything else stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/README.ru.md
+!/dist
