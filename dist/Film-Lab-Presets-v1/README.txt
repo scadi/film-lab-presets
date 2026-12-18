@@ -4,14 +4,14 @@ Film Lab - presets for Lightroom Classic
 Version 1.0, 2026-12-14
 Tested on Lightroom Classic 15.2.1 (Camera Raw, Process Version 15.4)
 
-CONTENTS: 85 presets in two branches.
+CONTENTS: 99 presets: 85 calibrated (two branches) and 14 legacy one-click looks.
 
 HOW TO IMPORT
 1. Lightroom Classic -> File -> Import Develop Profiles and Presets, pick this zip.
 2. The presets appear in the "Presets" panel in these groups:
    "01 Base - Kodak", "01 Base - Fuji", "01 Base - B+W", "02 Curve", "03 Grain"
-   (scan branch) and "001 Base - Kodak", "001 Base - Fuji", "001 Base - B+W", "002 Curve", "003 Grain"
-   (datasheet branch).
+   (scan branch), "001 Base - Kodak", "001 Base - Fuji", "001 Base - B+W", "002 Curve", "003 Grain"
+   (datasheet branch), and "Film Lab" / "User Films" (legacy one-click looks).
 Alternative without importing: unzip the archive into
    C:\Users\<name>\AppData\Roaming\Adobe\CameraRaw\Settings
 and restart Lightroom. The folder name inside does not matter, groups are read from the
@@ -65,6 +65,16 @@ DATASHEET BRANCH (001 / 002 / 003)
   (correlation of the shape is negative); both are kept as computed and not fitted to the scans.
   The datasheet colour mostly does not follow the scan branch in shape (band correlation is low or
   negative); the scans were not used and are not a criterion.
+
+LEGACY ONE-CLICK LOOKS (14)
+  The author's earlier looks made before the scan calibration. Unlike the layered
+  presets, each file is a complete one-click look with its own tone curve and grain:
+  Film Lab (13): CineStill 800T, Ektar 100, Fuji Acros 100 (B&W), Fuji Classic Chrome,
+    Fuji Pro 400H, Fuji Provia 100F, Fuji Superia 400, Fuji Velvia 50,
+    Kodak Ektachrome E100, LomoChrome Metropolis, LomoChrome Purple, Polaroid 600, Portra 400.
+  User Films (1): Codak Chrom.
+  They are not calibrated against the scans and do not belong to the 01-03 or 001-003
+  stacks; use one per frame instead of a layer stack.
 
 NOT IN THE PACKAGE
   - Kodak Ektachrome Cross Processed: cross-processing needs a separate mode

@@ -6,18 +6,21 @@ Film-emulation presets for **Adobe Lightroom Classic**, calibrated from real sca
 ColorChecker Digital SG chart: 21 Kodak and Fuji colour stocks, 15 B+W stocks in two
 exposure variants, plus separate tone and grain layers. A second, independent branch
 (`001` / `002` / `003`) builds 12 B+W and 8 colour stocks from the manufacturers' public
-datasheets instead of scans.
+datasheets instead of scans. The package also keeps 14 earlier one-click looks made before
+the calibration (`Film Lab` and `User Films`).
 
-The presets are not made by eye: the colour of every stock was recovered from the 140
-patches of a chart scanned on Noritsu and Frontier lab scanners, and matched against the
-nominal X-Rite values. This repository distributes the ready-to-use preset package only;
-the calibration tables and scans are not published.
+The calibrated presets are not made by eye: the colour of every stock was recovered from
+the 140 patches of a chart scanned on Noritsu and Frontier lab scanners, and matched against
+the nominal X-Rite values. The 14 legacy looks were made earlier and are kept as-is. This
+repository distributes the ready-to-use preset package only; the calibration tables and
+scans are not published.
 
 ## Quick start
 
 1. Download [`dist/Film-Lab-Presets-v1.zip`](dist/Film-Lab-Presets-v1.zip) and unzip it.
 2. Copy the folders `01 Base - *`, `02 Curve`, `03 Grain` (and, for the datasheet branch,
-   `001 Base - *`, `002 Curve`, `003 Grain`) to `%APPDATA%\Adobe\CameraRaw\Settings`.
+   `001 Base - *`, `002 Curve`, `003 Grain`; for the legacy looks, `Film Lab` and
+   `User Films`) to `%APPDATA%\Adobe\CameraRaw\Settings`.
 3. Restart Lightroom Classic. The presets appear in the **Presets** panel under their groups.
 
 Apply one layer 01 preset per frame and, optionally, one preset from `02 Curve` and one
@@ -51,11 +54,18 @@ curves, granularity and, for slide films, the dye spectra. No lab scans are invo
 | `002 Curve` | average H&D shape by development level: `1 Underdeveloped`, `2 Normal`, `3 Extended`, `4 Pushed` | 4 |
 | `003 Grain` | grain scaled from datasheet RMS granularity: `1 Fine`, `2 Medium`, `3 Coarse` | 3 |
 
+### Legacy one-click looks
+
+14 presets made before the scan calibration: 13 in `Film Lab` and 1 in `User Films`. Each
+file is a complete one-click look with its own tone curve and grain, not a layer in the
+`01`-`03` or `001`-`003` stacks; use one per frame instead of a layer stack. They are kept
+as-is and are not calibrated against the scans.
+
 ## What is in the repository
 
-- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 85 presets with a README and a
-  manifest.
-- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 85 XMP presets in ten folders,
+- `dist/Film-Lab-Presets-v1.zip`: the ready-to-use set of 99 presets (85 calibrated and 14
+  legacy one-click looks) with a README and a manifest.
+- `dist/Film-Lab-Presets-v1/`: the same package unpacked: 99 XMP presets in twelve folders,
   `README.txt` / `README.ru.txt`, `MANIFEST.csv` and `LICENSE.txt`.
 - `README.md` / `README.ru.md` and `LICENSE`.
 
@@ -84,6 +94,8 @@ scans stay out of this repository.
   Purple and Magenta luminance, and Portra 160 Green and Magenta hue) sit at their limits. The shape of
   the datasheet colour does not follow the scan branch (band correlation is low or negative); the scans
   are not a criterion for it. Portra 160 is the least reliable of the eight.
+- Legacy one-click looks (`Film Lab`, `User Films`): pre-calibration styling, no measured
+  accuracy claims; not part of the layer stacks.
 - B&W tone is modelled as linear (slope <= 1, black lift <= 24, white restored only in the
   last 6 %), so a preset can never add contrast.
 
